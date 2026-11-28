@@ -13,7 +13,7 @@
   "spread_median_pts": 4,
   "currency_profit": "USD",
   "first": "2008-01-02",
-  "bars": 110532
+  "bars": 110640
  },
  "XAGUSD": {
   "point": 0.001,
@@ -29,7 +29,7 @@
   "spread_median_pts": 20,
   "currency_profit": "USD",
   "first": "2008-11-07",
-  "bars": 105835
+  "bars": 105943
  },
  "EURUSD": {
   "point": 1e-05,
@@ -45,7 +45,7 @@
   "spread_median_pts": 0,
   "currency_profit": "USD",
   "first": "2008-01-02",
-  "bars": 117125
+  "bars": 117245
  },
  "GBPUSD": {
   "point": 1e-05,
@@ -77,7 +77,7 @@
   "spread_median_pts": 0,
   "currency_profit": "JPY",
   "first": "2008-01-02",
-  "bars": 117105
+  "bars": 117225
  },
  "AUDUSD": {
   "point": 1e-05,
